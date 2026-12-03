@@ -1,6 +1,6 @@
 ;; SET CUSTOM FILE
-(setq custom-file "~/programming/emacs/.emacs.custom.el")
-(load custom-file "~/programming/emacs/.emacs.custom.el")
+(setq custom-file "~/Programming/emacs/.emacs.custom.el")
+(load custom-file "~/Programming/emacs/.emacs.custom.el")
 
 ;; DISABLE SOME UI STUFF
 (menu-bar-mode -1)
@@ -11,7 +11,7 @@
 (column-number-mode 1)
 (show-paren-mode 1)
 (display-time-mode 1)
-;;(display-battery-mode 1) ;; FOR LAPTOP
+(display-battery-mode 1) ;; FOR LAPTOP
 (setq display-time-day-and-date t)
 (setq display-line-numbers 'relative)
 (setq display-line-numbers-type 'visual)
@@ -19,8 +19,10 @@
 (global-whitespace-mode t)
 
 ;; APPEARANCE
-(add-to-list 'default-frame-alist '(font . "Iosevka-20"))
-(load-theme 'cyberpunk t)
+(add-to-list 'default-frame-alist '(font . "Iosevka Term-20"))
+(add-to-list 'custom-theme-load-path
+       (expand-file-name "themes/" user-emacs-directory))
+(load-theme 'void-linux t)
 
 ;; IDO
 (ido-mode 1)
@@ -34,3 +36,4 @@
 (global-auto-revert-mode 1) ;; auto refresh buffers
 (setq global-auto-revert-non-file-buffers t) ;; revert directory and other buffers
 
+(setq php-html-template-major-mode 'web-mode) ;; php + html mode
